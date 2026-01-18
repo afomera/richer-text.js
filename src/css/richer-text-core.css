@@ -381,3 +381,7 @@ richer-text-editor a {
   width: 100% !important;
   min-height: 500px !important;
 }
+
+.text-editor-wrapper > .tiptap.ProseMirror > div > img {
+  width: 100%;
+}

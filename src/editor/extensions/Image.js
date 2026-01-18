@@ -51,7 +51,7 @@ export default Node.create({
       width: {
         default: "100%",
         parseHTML: (element) =>
-          element.style.width.includes("%") ? element.style.width : "100%",
+          element.attributes.width?.value.includes("%") ? element.attributes.width.value : "100%",
       }
     };
   },
